@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .animate-equalizer {
+    animation: bounce 0.5s infinite alternate;
+  }
+}
+
+@keyframes bounce {
+  0% { transform: scaleY(0.8); }
+  100% { transform: scaleY(1.3); }
+}
+
+body {
+  background-color: #050505;
+  color: white;
+  background-image: 
+    radial-gradient(circle at 15% 50%, rgba(255, 0, 255, 0.08), transparent 25%),
+    radial-gradient(circle at 85% 30%, rgba(0, 255, 255, 0.08), transparent 25%);
+  background-attachment: fixed;
+}
